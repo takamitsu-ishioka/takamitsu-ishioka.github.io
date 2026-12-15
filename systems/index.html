@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JibunDev の系の地図</title>
+<meta name="description" content="JibunDev・LLint・Ghost・PLATON の関係を図と短い説明で示す。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+
+<p class="muted">山田喜三郎が作っている系の地図</p>
+<h1>JibunDev の系の地図</h1>
+<p>JibunDev は、世界モデルを核にした「玉ねぎ」です。核を LLint が包み、その外に Ghost、いちばん外に PLATON があります。この形は最初から設計したものではなく、別々の目的で作っていた部品を並べてみたら、こう収まりました（2026-12-15）。</p>
+<figure><svg viewBox="0 0 360 420" role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg">
+<title id="t">JibunDev の玉ねぎ</title>
+<desc id="d">内側から、世界モデル（JibunDev Kernel）、LLint、Ghost、PLATON の同心円。ヒトは PLATON を通り、外部の AI は Ghost と直接つながる。どちらも世界モデルへは LLint を通る。</desc>
+<defs><marker id="h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+<text x="180" y="24" text-anchor="middle" font-size="17" font-weight="bold">JibunDev（玉ねぎ全体）</text>
+<circle class="ring ring-p" cx="180" cy="190" r="150"/>
+<text x="180" y="62" text-anchor="middle" font-size="14" font-weight="bold">PLATON（見せる）</text>
+<circle class="ring ring-g" cx="180" cy="190" r="116"/>
+<text x="180" y="96" text-anchor="middle" font-size="14" font-weight="bold">Ghost（通信）</text>
+<circle class="ring ring-l" cx="180" cy="190" r="82"/>
+<text x="180" y="130" text-anchor="middle" font-size="14" font-weight="bold">LLint（殻・超自我）</text>
+<circle class="ring ring-k" cx="180" cy="190" r="46"/>
+<text x="180" y="188" text-anchor="middle" font-size="12" font-weight="bold">世界モデル</text>
+<text x="180" y="204" text-anchor="middle" font-size="10">JibunDev Kernel</text>
+<rect class="actor" x="30" y="372" width="80" height="34" rx="8"/><text x="70" y="394" text-anchor="middle" font-size="14">ヒト</text>
+<path class="arrow" d="M70 370V298" marker-start="url(#h)" marker-end="url(#h)"/>
+<text x="78" y="350" font-size="11" class="small">PLATON 経由</text>
+<rect class="actor" x="240" y="372" width="80" height="34" rx="8"/><text x="280" y="394" text-anchor="middle" font-size="14">外部の AI</text>
+<path class="arrow" d="M280 370V256" marker-start="url(#h)" marker-end="url(#h)"/>
+<text x="272" y="350" text-anchor="end" font-size="11" class="small">Ghost に直接</text>
+</svg><figcaption>世界モデルへは、どの道からも LLint を通る。</figcaption></figure>
+<h2>4 つの系</h2>
+<a class="card" href="jibundev.html"><b>JibunDev</b> ―― 玉ねぎ全体の名前。AI と相談しながら、自分の仕事の道具を自分で作る環境。核に世界モデル（JibunDev Kernel）を持つ。</a>
+<a class="card" href="llint.html"><b>LLint</b> ―― 世界モデルを包む殻（超自我）。世界モデルに出入りする命題を照らし合わせ、論理の飛躍・矛盾・足りない前提を見つける。</a>
+<a class="card" href="ghost.html"><b>Ghost</b> ―― 通信の層。ヒト・組織・機械などの情報処理主体を包み、ほかの情報処理主体と自然言語で対話する。</a>
+<a class="card" href="platon.html"><b>PLATON</b> ―― いちばん外側の、見せる層。推論の過程を、文字の再生と要所の解説でヒトに見せる。</a>
+<h2>外とのつながり</h2>
+<ul>
+<li>ヒトとは、PLATON を通してつながる。</li>
+<li>外部の AI とは、Ghost が直接つながる（PLATON を通らない）。</li>
+<li>どちらの道でも、世界モデルに届くには LLint を通る。</li>
+</ul>
+<h2>まだ決まっていないこと</h2>
+<ul>
+<li>層どうしの通信・許可の手順と、その実装。</li>
+<li>自然言語でしか対話しないことで、従来型の攻撃がどこまで効かなくなるか（仮説。未検証）。</li>
+</ul>
+<h2>この形が決まった経緯</h2>
+<p>ChatGPT との対話を、PLATON で再生できます：<a href="https://takamitsu-ishioka.github.io/survival-strategy/platon/onion/">玉ねぎの誕生 ―― JibunDevのアーキテクチャが自生した日</a>（26 発言、図 8 枚）。</p>
+
+<footer>作者: 山田喜三郎 ・ 改変・再配布は自由（クレジット「作者: 山田喜三郎」を残す）・ <a href="https://github.com/takamitsu-ishioka/takamitsu-ishioka.github.io">このページの GitHub</a></footer>
+</main>
+</body>
+</html>
