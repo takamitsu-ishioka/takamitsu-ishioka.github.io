@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ghost ―― 系の地図</title>
-<meta name="description" content="Ghost は通信の層。情報処理主体を包み、ほかの情報処理主体と自然言語で対話する。">
+<meta name="description" content="Ghost は対内の系。内部の情報処理主体と、自然言語で直接対話する。">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,33 +13,33 @@
 
 <h1>Ghost</h1>
 <p class="muted">本人がいなくても、ghost はいる。</p>
-<p><b>通信の層</b>です。ヒト・組織・機械などの情報処理主体を包み、ほかの情報処理主体と自然言語で対話できるようにします。</p>
+<p><b>対内の系</b>です。ヒト・組織・機械などの情報処理主体を包み、内部の情報処理主体と自然言語で対話できるようにします。内部とは、login して書き込めるユーザーのことで、ヒトか、AI か、決定論機械かは区別しません。</p>
 <ul>
-<li>外に対して：自然言語での通信を可能にする。</li>
-<li>内に対して：包んだ主体の計算量を減らす。</li>
+<li>相手に対して：自然言語での通信を可能にする。</li>
+<li>包んだ主体に対して：その計算量を減らす。</li>
 </ul>
-<p>外部の AI とは、PLATON を通らずに Ghost が直接対話します。</p>
+<p>外部の情報処理主体は、Ghost に直接ではなく、<a href="platon.html">PLATON</a> を経由します。</p>
 <figure><svg viewBox="0 0 360 420" role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg">
 <title id="t">JibunDev の玉ねぎ</title>
-<desc id="d">内側から、世界モデル（JibunDev Kernel）、LLint、Ghost、PLATON の同心円。ヒトは PLATON を通り、外部の AI は Ghost と直接つながる。どちらも世界モデルへは LLint を通る。</desc>
+<desc id="d">内側から、世界モデル（JibunDev Kernel）、LLint、Ghost、PLATON の同心円。外部の情報処理主体は PLATON を経由し、内部の情報処理主体は Ghost と直接つながる。どちらも世界モデルへは LLint を通る。</desc>
 <defs><marker id="h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
 <text x="180" y="24" text-anchor="middle" font-size="17" font-weight="bold">JibunDev（玉ねぎ全体）</text>
 <circle class="ring ring-p" cx="180" cy="190" r="150"/>
-<text x="180" y="62" text-anchor="middle" font-size="14" font-weight="bold">PLATON（見せる）</text>
+<text x="180" y="62" text-anchor="middle" font-size="14" font-weight="bold">PLATON（対外）</text>
 <circle class="ring ring-g here" cx="180" cy="190" r="116"/>
-<text x="180" y="96" text-anchor="middle" font-size="14" font-weight="bold">Ghost（通信）</text>
+<text x="180" y="96" text-anchor="middle" font-size="14" font-weight="bold">Ghost（対内）</text>
 <circle class="ring ring-l" cx="180" cy="190" r="82"/>
 <text x="180" y="130" text-anchor="middle" font-size="14" font-weight="bold">LLint（殻・超自我）</text>
 <circle class="ring ring-k" cx="180" cy="190" r="46"/>
 <text x="180" y="188" text-anchor="middle" font-size="12" font-weight="bold">世界モデル</text>
 <text x="180" y="204" text-anchor="middle" font-size="10">JibunDev Kernel</text>
-<rect class="actor" x="30" y="372" width="80" height="34" rx="8"/><text x="70" y="394" text-anchor="middle" font-size="14">ヒト</text>
-<path class="arrow" d="M70 370V298" marker-start="url(#h)" marker-end="url(#h)"/>
+<rect class="actor" x="20" y="370" width="100" height="44" rx="8"/><text x="70" y="388" text-anchor="middle" font-size="13">外部の</text><text x="70" y="405" text-anchor="middle" font-size="13">情報処理主体</text>
+<path class="arrow" d="M70 368V298" marker-start="url(#h)" marker-end="url(#h)"/>
 <text x="78" y="350" font-size="11" class="small">PLATON 経由</text>
-<rect class="actor" x="240" y="372" width="80" height="34" rx="8"/><text x="280" y="394" text-anchor="middle" font-size="14">外部の AI</text>
-<path class="arrow" d="M280 370V256" marker-start="url(#h)" marker-end="url(#h)"/>
+<rect class="actor" x="230" y="370" width="100" height="44" rx="8"/><text x="280" y="388" text-anchor="middle" font-size="13">内部の</text><text x="280" y="405" text-anchor="middle" font-size="13">情報処理主体</text>
+<path class="arrow" d="M280 368V256" marker-start="url(#h)" marker-end="url(#h)"/>
 <text x="272" y="350" text-anchor="end" font-size="11" class="small">Ghost に直接</text>
-</svg><figcaption>太い線が Ghost。外部の AI とは、ここで直接つながる。</figcaption></figure>
+</svg><figcaption>太い線が Ghost。内部の情報処理主体とは、ここで直接つながる。</figcaption></figure>
 <h2>リンク</h2>
 <ul>
 <li>GitHub：<a href="https://github.com/takamitsu-ishioka/ghost">https://github.com/takamitsu-ishioka/ghost</a></li>
